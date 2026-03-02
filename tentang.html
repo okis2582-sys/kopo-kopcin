@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tentang - KOPCIN</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f4f1ee;
+}
+
+/* NAVBAR */
+nav{
+    background:#3e2723;
+    padding:18px 25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.logo img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+/* GARIS TIGA */
+.menu-toggle{
+    font-size:28px;
+    color:white;
+    cursor:pointer;
+}
+
+/* SIDEBAR */
+.menu{
+    position:fixed;
+    top:0;
+    right:-250px;
+    width:250px;
+    height:100%;
+    background:#3e2723;
+    padding-top:100px;
+    transition:0.4s ease;
+}
+
+.menu a{
+    display:block;
+    padding:20px 30px;
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+}
+
+.menu a:hover{
+    color:#ffcc80;
+}
+
+/* HERO */
+.hero{
+    height:45vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('tempat1.jpeg') center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    margin-top:70px;
+}
+
+.hero h1{
+    background:rgba(0,0,0,0.6);
+    padding:15px 25px;
+    border-radius:10px;
+}
+
+/* CONTAINER */
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:70px 20px;
+}
+
+/* CONTENT BOX */
+.box{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.1);
+    margin-bottom:40px;
+}
+
+/* OWNER */
+.owner{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    align-items:center;
+}
+
+.owner img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #d7ccc8;
+}
+
+.owner-info{
+    flex:1;
+}
+
+/* VISI MISI */
+.visi-misi{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.visi-misi .box{
+    flex:1;
+}
+
+/* FOOTER */
+footer{
+    background:#3e2723;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .owner{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .visi-misi{
+        flex-direction:column;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">
+        <img src="logo.jpeg">
+        KOPCIN
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+
+<!-- SIDEBAR MENU -->
+<div class="menu" id="menu">
+    <a href="index.html">Home</a>
+    <a href="tempat.html">Tempat</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="tentang.html">Tentang Toko</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Tentang KOPCIN ☕</h1>
+</section>
+
+<div class="container">
+
+    <div class="box">
+        <p>
+            KOPCIN (Kopi Senja) adalah kedai kopi yang menghadirkan suasana nyaman 
+            dan hangat untuk bersantai bersama teman dan keluarga.
+        </p>
+        <p>
+            Kami menggunakan biji kopi pilihan berkualitas tinggi yang diracik
+            oleh barista profesional untuk memberikan cita rasa terbaik.
+        </p>
+        <p>
+            Berdiri sejak tahun 2026 di Sidoarjo, KOPCIN menjadi tempat favorit
+            untuk menikmati kopi di sore hari.
+        </p>
+    </div>
+
+    <div class="box owner">
+        <img src="pemilik.jpeg">
+        <div class="owner-info">
+            <h3>Nama Pemilik: OKY SETIAWAN</h3>
+            <p>
+                Oky Setiawan adalah pendiri KOPCIN yang memiliki passion di bidang kopi 
+                dan bisnis kuliner.
+            </p>
+        </div>
+    </div>
+
+    <div class="visi-misi">
+        <div class="box">
+            <h3>Visi</h3>
+            <p>Menjadi kedai kopi terbaik dan ternyaman di Nganjuk.</p>
+        </div>
+
+        <div class="box">
+            <h3>Misi</h3>
+            <ul>
+                <li>Menyajikan kopi berkualitas</li>
+                <li>Memberikan pelayanan terbaik</li>
+                <li>Menciptakan suasana nyaman</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 KOPCIN | All Rights Reserved</p>
+</footer>
+
+<script>
+function toggleMenu(){
+    var menu = document.getElementById("menu");
+    if(menu.style.right === "0px"){
+        menu.style.right = "-250px";
+    } else {
+        menu.style.right = "0";
+    }
+}
+</script>
+
+</body>
+</html>

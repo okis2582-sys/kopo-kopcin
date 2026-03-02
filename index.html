@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KOPCIN (Kopi Senja)</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:linear-gradient(to bottom,#f4e2d8,#e6ccb2);
+}
+
+/* NAVBAR */
+nav{
+    background:#3e2723;
+    padding:15px 25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.logo img{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.menu-toggle{
+    font-size:28px;
+    color:white;
+    cursor:pointer;
+}
+
+.menu{
+    position:fixed;
+    top:0;
+    right:-250px;
+    width:250px;
+    height:100%;
+    background:#3e2723;
+    padding-top:100px;
+    transition:0.4s ease;
+}
+
+.menu a{
+    display:block;
+    padding:20px 30px;
+    color:white;
+    text-decoration:none;
+}
+
+.menu a:hover{
+    color:#ffcc80;
+}
+
+/* SLIDER */
+.slider{
+    margin-top:90px;
+    width:90%;
+    max-width:1000px;
+    height:300px;
+    margin-left:auto;
+    margin-right:auto;
+    overflow:hidden;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+    position:relative;
+}
+
+.slide{
+    width:100%;
+    height:100%;
+    position:absolute;
+    opacity:0;
+    transition:opacity 1s ease-in-out;
+}
+
+.slide img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+/* CONTAINER */
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:50px 20px;
+    text-align:center;
+}
+
+.section-title{
+    margin-top:40px;
+    font-size:24px;
+    color:#3e2723;
+}
+
+.menu-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    width:260px;
+    padding:15px;
+    border-radius:15px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.card img{
+    width:100%;
+    height:170px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+/* FOOTER */
+footer{
+    background:#3e2723;
+    color:white;
+    text-align:center;
+    padding:25px 20px;
+    margin-top:60px;
+}
+
+/* SOSIAL MEDIA */
+.sosial-media{
+    margin-top:15px;
+}
+
+.sosial-media a{
+    display:inline-block;
+    margin:0 10px;
+}
+
+.sosial-media img{
+    width:35px;
+    transition:0.3s;
+}
+
+.sosial-media img:hover{
+    transform:scale(1.2);
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">
+        <img src="logo.jpeg">
+        KOPCIN
+    </div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+
+<div class="menu" id="menu">
+    <a href="index.html">Home</a>
+    <a href="tempat.html">Tempat</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="tentang.html">Tentang Toko</a>
+</div>
+
+<div class="slider">
+    <div class="slide active">
+        <img src="tempat1.jpeg">
+    </div>
+    <div class="slide">
+        <img src="tempat2.jpeg">
+    </div>
+    <div class="slide">
+        <img src="tempat3.jpeg">
+    </div>
+</div>
+
+<div class="container">
+
+    <h2 class="section-title">☕ Menu Minuman</h2>
+    <div class="menu-container">
+        <div class="card">
+            <img src="kopisusu.jpg">
+            <h3>Kopi Susu</h3>
+            <p>Rp 7.000</p>
+        </div>
+        <div class="card">
+            <img src="coklat.jpg">
+            <h3>Coklat Milk</h3>
+            <p>Rp 7.000</p>
+        </div>
+        <div class="card">
+            <img src="jeruk.jfif">
+            <h3>Jeruk</h3>
+            <p>Rp 4.000</p>
+        </div>
+
+             <div class="card">
+            <img src="ilustrasi-minuman-matcha.jpg">
+            <h3>Matcha</h3>
+            <p>Rp 7.000</p>
+        </div>
+
+               <div class="card">
+            <img src="melontea.png">
+            <h3>Lemon tea</h3>
+            <p>Rp 6.000</p>
+        </div>
+
+        
+               <div class="card">
+            <img src="popesss.png">
+            <h3>Pop ess</h3>
+            <p>Rp 5.000</p>
+        </div>
+
+        
+               <div class="card">
+            <img src="popmilk.jpg">
+            <h3>Pop Milk</h3>
+            <p>Rp 6.000</p>
+        </div>
+
+          
+               <div class="card">
+            <img src="kopihitam.webp">
+            <h3>Kopi Hitam</h3>
+            <p>Rp 3.000</p>
+        </div>
+
+          
+               <div class="card">
+            <img src="kopisaset.jfif">
+            <h3>Kopi Kemasan</h3>
+            <p>Rp 4.000</p>
+        </div>
+
+        
+               <div class="card">
+            <img src="bengbeng.jpg">
+            <h3>Beng-beng</h3>
+            <p>Rp 5.000</p>
+        </div>
+
+        
+               <div class="card">
+            <img src="kukubima.jpg">
+            <h3>Kukubima-Exstrajoss</h3>
+            <p>Rp 4.000</p>
+        </div>
+    </div>
+
+    <h2 class="section-title">🍽️ Menu Makanan</h2>
+    <div class="menu-container">
+        <div class="card">
+            <img src="miegelas.jpg">
+            <h3>Mie Gelas</h3>
+            <p>Rp 2.500</p>
+        </div>
+        <div class="card">
+            <img src="jeli.jpg">
+            <h3>Jely Milk</h3>
+            <p>Rp 3.000</p>
+        </div>
+        <div class="card">
+            <img src="popmie.jpg">
+            <h3>Pop Mie</h3>
+            <p>Rp 10.000</p>
+        </div>
+
+         <div class="card">
+            <img src="nasi-bakar-kalasan.jpg">
+            <h3>Nasi Bakar</h3>
+            <p>Rp 10.000</p>
+        </div>
+
+         <div class="card">
+            <img src="gorengan.webp">
+            <h3>Gorengan</h3>
+            <p>Rp 1.000</p>
+        </div>
+
+         <div class="card">
+            <img src="images.jfif">
+            <h3>Jely Bola</h3>
+            <p>Rp 1.000</p>
+        </div>
+
+             <div class="card">
+            <img src="bakaran.jfif">
+            <h3>Bakaran</h3>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 KOPCIN | All Rights Reserved</p>
+
+    <div class="sosial-media">
+        <a href="https://www.tiktok.com/@kopcin.id?is_from_webapp=1&sender_device=pc" target="_blank">
+            <img src="tiktok.png" alt="TikTok">
+        </a>
+
+        <a href="https://www.instagram.com/kopicinta.id5?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+            <img src="instagram.jpg" alt="Instagram">
+        </a>
+
+        <a href="https://www.gojek.com" target="_blank">
+            <img src="gojek.png" alt="Gojek">
+        </a>
+
+        <a href="https://www.shopeefood.co.id/" target="_blank">
+            <img src="shoppe.png" alt="ShopeeFood">
+        </a>
+    </div>
+</footer>
+
+<script>
+
+function toggleMenu(){
+    var menu = document.getElementById("menu");
+    if(menu.style.right === "0px"){
+        menu.style.right = "-250px";
+    } else {
+        menu.style.right = "0";
+    }
+}
+
+let slides = document.querySelectorAll(".slide");
+let index = 0;
+
+function showSlide(){
+    slides.forEach(slide => slide.classList.remove("active"));
+    index++;
+    if(index >= slides.length){
+        index = 0;
+    }
+    slides[index].classList.add("active");
+}
+
+setInterval(showSlide, 3000);
+
+</script>
+
+</body>
+</html>
